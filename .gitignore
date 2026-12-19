@@ -1,0 +1,7 @@
+cloudflared
+*.log
+.config/
+__pycache__/
+.env
+*.key
+*.pem
